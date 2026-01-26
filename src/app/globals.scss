@@ -25,9 +25,9 @@ html {
 }
 
 body {
-  font-family: 'Segoe UI Variable', sans-serif !important;
+  font-family: 'Inter', sans-serif;
   color: rgb(var(--foreground-rgb));
-  background-color: #0A0A0A !important;
+  background-color: #0A0A0A;
   background: linear-gradient(to bottom,
       transparent,
       rgb(var(--background-end-rgb))) rgb(var(--background-start-rgb));
