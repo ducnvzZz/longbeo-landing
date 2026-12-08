@@ -1,5 +1,6 @@
 import { FC, useState, useEffect } from "react";
 import clsx from "clsx";
+import Link from "next/link";
 
 export type HeaderProps = {
   classes: {
@@ -25,9 +26,9 @@ export const Header: FC<HeaderProps> = ({
     <header className={clsx(classes.header, isScrolled && classes.scrolled)}>
       <div className={clsx('container mx-auto px-6', classes.container)}>
         <div className="flex justify-between items-center w-full md:w-auto">
-          <a href="/" className="flex items-center gap-2">
+          <Link href="/" prefetch={false} className="flex items-center gap-2">
             <img src="/images/logo.png" alt="Dichvumat logo" className="h-10 md:h-12 w-auto object-contain" />
-          </a>
+          </Link>
           
           {/* Mobile Menu Toggle */}
           <button 

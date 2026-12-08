@@ -10,14 +10,15 @@
 .panel {
   @apply relative my-12 md:my-32 px-6 md:px-14 flex flex-col justify-center;
 
-  @media (max-width: 767px) {
-    @apply mt-32;
-  }
   max-width: 100%;
   // @apply md:w-[1280px] md:h-[1200px];
   flex-shrink: 0;
 
   border-radius: 32px;
+
+  @media (max-width: 767px) {
+    @apply mt-32;
+  }
 }
 
 .h1 {

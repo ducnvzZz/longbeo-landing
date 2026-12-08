@@ -22,7 +22,7 @@ export const Disclaimer: FC<DisclaimerProps> = ({ classes }) => {
           All claims, content, designs, algorithms, estimates, roadmaps, specifications, and performance measurements
           described in this project are made in good faith by{' '}
           <span className="font-bold">Spores Labs, Spores Launchpad, Spores Network</span>, and its affiliates{' '}
-          <span className="font-bold">("SL")</span>. It is the responsibility of the reader to verify the accuracy and
+          <span className="font-bold">(&quot;SL&quot;)</span>. It is the responsibility of the reader to verify the accuracy and
           truthfulness of this information. Furthermore, nothing in this project constitutes a solicitation for
           investment. Any content produced by <span className="font-bold">SL</span> or developer resources provided by{' '}
           <span className="font-bold">SL</span> have not been subject to audit and are for educational and inspirational
